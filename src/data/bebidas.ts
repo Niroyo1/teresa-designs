@@ -31,16 +31,18 @@ export const bebidas: MenuPage = {
         { name: 'Té con leche', price: 150 },
         { name: 'Submarino', price: 185, description: 'Chocolate con leche' },
         { name: 'Jugo de naranja', price: 110 },
+        { name: 'Limonada', price: 110 },
         {
           name: 'Frappé/Licuado',
-          price: 170,
+          price: 175,
           description: 'De naranja, agua o leche',
           options: [
             'Frutilla',
             'Frutos rojos',
             'Detox (verdes)',
-            'Durazno',
             'Banana y arándanos',
+            'Mix tropical (ananá y mango)',
+            'Maracuyá'
           ],
         },
         { name: 'Agua Vitale 600ml', price: 60 },
