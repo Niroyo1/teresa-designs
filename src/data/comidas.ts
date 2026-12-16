@@ -103,9 +103,9 @@ export const comidas: MenuPage = {
             'Limón y frutos rojos',
             'Chocolate c/ganache',
             'Manzana y caramelo',
-            'Vasca',
           ],
         },
+        { name: 'Vasca', price: 125 },
         { name: 'Roll de canela', price: 125 },
         {
           name: 'Porción de postre',

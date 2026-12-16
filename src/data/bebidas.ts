@@ -35,7 +35,6 @@ export const bebidas: MenuPage = {
         {
           name: 'Frappé/Licuado',
           price: 175,
-          description: 'De naranja, agua o leche',
           options: [
             'Frutilla',
             'Frutos rojos',
