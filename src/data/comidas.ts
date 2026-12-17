@@ -4,7 +4,7 @@ export const comidas: MenuPage = {
   id: 'comidas',
   label: 'Comidas',
   layout: 'columns',
-  notice: 'Consultar stock y disponibilidad de postres enteros en mostrador',
+  notice: 'Consultar stock y disponibilidad de productos en mostrador',
   sections: [
     {
       title: 'Salados',
